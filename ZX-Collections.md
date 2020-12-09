@@ -8,7 +8,7 @@ Ejemplo:
 
 Se puede ver como un "seguir" a alguien en una red social.
 
-Para probar, seleccionar "Editar bibliotecas -> Añadir -> ZXCollection -> Remoto" en introducir la URL: https://github.com/area51bis/zxplorer/raw/main/collections/yandex2020.json
+Para probar, seleccionar "Editar bibliotecas -> Añadir -> ZXCollection -> Remoto" e introducir la URL: https://github.com/area51bis/zxplorer/raw/main/collections/yandex2020.json
 
 
 **NOTA: Esta funcionalidad y el formato de las colecciones está en desarrollo y puede cambiar en cualquier momento**
